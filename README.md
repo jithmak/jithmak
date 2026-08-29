@@ -94,15 +94,6 @@ My personal portfolio showcasing analytics, data science, and software projects.
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jithmak&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jithmak&layout=compact&hide_border=true" height="165" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/jithma-kamburugamuwa/)
