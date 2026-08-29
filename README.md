@@ -4,7 +4,8 @@
 
 I turn business and financial data into clear insights, dashboards, and decision-support tools using **Python, SQL, Power BI, Looker Studio, Tableau, Excel, and Google Sheets**.
 
-My interests include **financial analytics, marketing analytics, business intelligence, automation, and applied data science**. I also enjoy building practical software and AI-powered tools alongside analytics projects.
+My interests include **financial analytics, marketing analytics, business intelligence, automation, and applied data science**. 
+I also enjoy building practical software and AI-powered tools alongside analytics projects.
 
 ---
 
